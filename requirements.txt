@@ -1,0 +1,6 @@
+pymupdf
+numpy
+easyocr
+transformers
+torch
+werkzeug (or whatever web framework you are using like Flask/FastAPI)
